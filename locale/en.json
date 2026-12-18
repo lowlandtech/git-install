@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git install",
+    "description": "Install files from a GitHub repository branch into a folder, removing Git metadata and excluded paths. Repository manifests map paths into the install root and manage appends such as AGENT.md blocks. Adds the git_install tool and the git-install skill."
+  }
+}

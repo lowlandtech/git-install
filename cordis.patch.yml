@@ -1,0 +1,3 @@
+- insert:
+    - id: git-install
+      name: '@lowlandtech/git-install'

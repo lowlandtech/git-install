@@ -1,0 +1,61 @@
+{
+  "name": "@lowlandtech/git-install",
+  "version": "0.2.0",
+  "description": "Install files from a GitHub repository branch without Git metadata, with repository-owned layout mappings, managed appends, glob exclusions, a CLI, a DSH tool, and a bundled skill.",
+  "license": "MIT",
+  "author": "LowlandTech",
+  "homepage": "https://github.com/lowlandtech/git-install#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lowlandtech/git-install.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lowlandtech/git-install/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "git",
+    "install",
+    "github",
+    "scaffold",
+    "skills",
+    "dsh"
+  ],
+  "type": "module",
+  "icon": "icon.png",
+  "bin": {
+    "git-install": "bin/git-install.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./core": "./lib/install.js",
+    "./patterns": "./lib/patterns.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "bin",
+    "icon.png",
+    "index.js",
+    "lib",
+    "LICENSE",
+    "README.md",
+    "cordis.patch.yml",
+    "locale",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
